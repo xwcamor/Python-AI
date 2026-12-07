@@ -1,59 +1,50 @@
-# Python AI
+# Python AI Projects
 
-A curated collection of Python projects and practical examples focused on artificial intelligence, computer vision, speech, and automation.
+A single repository for practical Python experiments and small applications involving computer vision, speech, automation, and AI.
 
-This repository is the **catalog and entry point** for the projects listed below. Each project remains in its own repository so it can evolve, install dependencies, and document its setup independently.
+## Projects
 
-## Project catalog
-
-### Computer vision
-
-| Project | Description | Repository |
+| Project | Description | Folder |
 |---|---|---|
-| Python Camera Examples | Experiments with camera input, eye and face detection, finger tracking, and visual effects. | [python_camera_examples](https://github.com/xwcamor/python_camera_examples) |
-| Python Voice Background Face | Experiments combining voice interaction and face-related processing. | [python_voice_bg_face](https://github.com/xwcamor/python_voice_bg_face) |
+| Camera Examples | Webcam experiments with OpenCV and MediaPipe: eye/smile detection, hand landmarks, face mesh, and visual overlays. | [projects/camera-examples](projects/camera-examples/) |
+| Voice and Face | Real-time webcam face-mask overlay with microphone audio pitch processing. | [projects/voice-face](projects/voice-face/) |
+| Text to Voice | Flask application for user registration, login, and text-to-speech generation with gTTS and MySQL. | [projects/text-to-voice](projects/text-to-voice/) |
+| Notifier | Notification project source archive and deployment guide. | [projects/notifier](projects/notifier/) |
 
-### Speech and audio
+## Repository layout
 
-| Project | Description | Repository |
-|---|---|---|
-| Python Text to Voice | A text-to-speech example application. | [python_text_to_voice](https://github.com/xwcamor/python_text_to_voice) |
+```text
+Python-AI/
+├── README.md
+└── projects/
+    ├── camera-examples/
+    ├── voice-face/
+    ├── text-to-voice/
+    └── notifier/
+```
 
-### Automation and utilities
+## Setup
 
-| Project | Description | Repository |
-|---|---|---|
-| Python Notifier | A Python notification utility and its setup guide. | [python_notifier](https://github.com/xwcamor/python_notifier) |
+Projects are independent. **Do not install every dependency into one shared environment.** Create a separate virtual environment in the project folder you intend to run, then follow that project's README and install its own `requirements.txt`.
 
-## Related projects
+Example:
 
-These projects are related to AI and computer vision, but use web technologies rather than Python. They are listed separately to keep the technology boundaries clear.
+```bash
+cd projects/camera-examples
+python -m venv .venv
+# Windows
+.venv\\Scripts\\activate
+# macOS / Linux
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
 
-| Project | Description | Repository |
-|---|---|---|
-| HTML TensorFlow Webcam Examples | Browser-based webcam experiments using TensorFlow.js and JavaScript. | [html_tensorflow_webcam_examples](https://github.com/xwcamor/html_tensorflow_webcam_examples) |
+Some projects require hardware (webcam, microphone, speakers), a local MySQL database, or external image assets. Read the project-specific instructions before running them.
 
-## Repository organization
+## Scope
 
-- Each linked repository owns its source code, dependencies, installation instructions, and project-specific documentation. The Python camera, voice/face, and text-to-speech repositories include setup instructions and dependency manifests.
-- This repository provides a central index; it does not combine or duplicate the projects.
-- New projects should be added here when they fit one of the categories above.
+This repository is a curated collection of independent learning projects, not a unified Python package or production platform. Each project keeps its own dependencies and runtime configuration.
 
-## Planned areas
+## Maintainer
 
-The collection may grow to include practical examples involving:
-
-- OpenCV and MediaPipe
-- FastAPI and Python REST APIs
-- Machine learning with scikit-learn
-- Generative AI and local models
-- Document and image processing
-- Workflow automation
-
-## Getting started
-
-Open the repository linked in the project catalog that you want to explore. Follow that repository's own README for requirements, installation, and execution instructions.
-
----
-
-Maintained by [@xwcamor](https://github.com/xwcamor).
+[@xwcamor](https://github.com/xwcamor)

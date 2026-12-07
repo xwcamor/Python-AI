@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Flask runtime data
+flask_session/
+instance/
+
+# Generated audio
+static/audio_*.mp3
