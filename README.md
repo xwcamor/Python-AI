@@ -35,7 +35,7 @@ These projects are related to AI and computer vision, but use web technologies r
 
 ## Repository organization
 
-- Each linked repository owns its source code, dependencies, installation instructions, and project-specific documentation.
+- Each linked repository owns its source code, dependencies, installation instructions, and project-specific documentation. The Python camera, voice/face, and text-to-speech repositories include setup instructions and dependency manifests.
 - This repository provides a central index; it does not combine or duplicate the projects.
 - New projects should be added here when they fit one of the categories above.
 
